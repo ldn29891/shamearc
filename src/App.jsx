@@ -946,7 +946,7 @@ const STEPS = FACTORS.flatMap((f) => [
 //  MAIN APP
 // ─────────────────────────────────────────────────────────────
 
-export default function ShameToGloryDOE() {
+export default function App() {
   const [phase, setPhase]           = useState("intro");
   const [stepIdx, setStepIdx]       = useState(0);
   const [answers, setAnswers]       = useState({});
